@@ -34,7 +34,8 @@ while True:
     print("Server > ",s.recv(1024).decode())
 ```
 ## OUPUT
-![Uploading image.png…]()
+
+<img width="1503" height="562" alt="image" src="https://github.com/user-attachments/assets/689df1f1-20bf-43bc-918b-d8255d917c72" />
 
 ## RESULT
 Thus, the python program for creating Echo Client and Echo Server using TCP Sockets Links 
