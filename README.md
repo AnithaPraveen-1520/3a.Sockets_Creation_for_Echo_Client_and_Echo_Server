@@ -9,7 +9,33 @@ Sockets Links.
  server .
 4. Send and receive the message using the send function in socket.
 ## PROGRAM
+Developed By: Anitha P
+Register Number : 212225040022
+
+server.py
+```
+import socket 
+s=socket.socket() 
+s.bind(('localhost',8100)) 
+s.listen(5) 
+c,addr=s.accept() 
+while True: 
+    ClientMessage=c.recv(1024).decode() 
+    c.send(ClientMessage.encode())
+```
+client.py
+```
+import socket 
+s=socket.socket() 
+s.connect(('localhost',8100)) 
+while True: 
+    msg=input("Client :") 
+    s.send(msg.encode()) 
+    print("Server > ",s.recv(1024).decode())
+```
 ## OUPUT
+![Uploading image.png…]()
+
 ## RESULT
 Thus, the python program for creating Echo Client and Echo Server using TCP Sockets Links 
 was successfully created and executed.
